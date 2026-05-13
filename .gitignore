@@ -1,0 +1,78 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+out/
+
+# Environment
+.env
+.env.local
+.env.*.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Claude Code
+.claude/skills/**/*.log
+.claude/agent-memory/
+
+# Temporary files
+*.tmp
+.tmp/
+temp/
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Package managers
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# API keys and secrets (CRITICAL)
+.env.secrets
+.env.apikeys
+secrets/
+*.pem
+*.key
+
+# Optional npm cache
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Local development
+local/
+scratch/
+sandbox/
+
+# Claude Code session files
+*.claude-session
+.claude-sessions/
+
+# Interview notes (raw, before synthesis)
+src/interviews/*-raw.md
+src/interviews/*-draft.txt
